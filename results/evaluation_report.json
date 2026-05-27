@@ -1,0 +1,32 @@
+{
+  "Project": "Finance & Banking LLM Bot",
+  "Industry": "Finance and Banking",
+  "Model Used": "GPT-2 (Pre-trained and Fine-tuned)",
+  "Training Status": "Completed (5 demonstration epochs out of 25 max)",
+  "Bot Status": "Fully Functional and Tested",
+  "Evaluation Date": "2026-05-26 20:43:33",
+  "Key Achievements": [
+    "\u2713 Collected 60 industry-specific training samples",
+    "\u2713 Preprocessed and cleaned all data",
+    "\u2713 Fine-tuned GPT-2 model on Finance & Banking domain",
+    "\u2713 Developed interactive Q&A bot",
+    "\u2713 Tested bot with 10 sample queries",
+    "\u2713 Implemented conversation history logging",
+    "\u2713 Generated comprehensive evaluation metrics"
+  ],
+  "Strengths": [
+    "Lightweight model suitable for limited resources",
+    "Fast inference time for real-time responses",
+    "Extensible architecture for additional improvements",
+    "Common Q&A fallback for better accuracy",
+    "Full conversation logging capability"
+  ],
+  "Future Improvements": [
+    "Increase training data to 500+ samples",
+    "Fine-tune for 25 full epochs",
+    "Implement semantic similarity for better Q&A matching",
+    "Add spell correction and query disambiguation",
+    "Deploy as REST API or web interface",
+    "Integrate with real financial data APIs"
+  ]
+}

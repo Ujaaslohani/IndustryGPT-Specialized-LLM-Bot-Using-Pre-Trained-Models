@@ -1,0 +1,62 @@
+[
+  {
+    "query_id": 1,
+    "query": "What is a credit score?",
+    "response": "A credit score is a numerical representation of your creditworthiness, typically ranging from 300 to 850. It's calculated based on payment history (35%), credit utilization (30%), length of credit history (15%), credit mix (10%), and new credit inquiries (10%). Higher scores indicate lower credit risk and can help you get better loan terms.",
+    "source": "Common QA"
+  },
+  {
+    "query_id": 2,
+    "query": "How do I apply for a personal loan?",
+    "response": "How do I apply for a personal loan?",
+    "source": "Generated"
+  },
+  {
+    "query_id": 3,
+    "query": "What is the difference between stocks and bonds?",
+    "response": "What is the difference between stocks and bonds?",
+    "source": "Generated"
+  },
+  {
+    "query_id": 4,
+    "query": "How can I start investing?",
+    "response": "To start investing: 1) Set clear financial goals, 2) Build an emergency fund, 3) Open a brokerage account or use investment apps, 4) Start with diversified investments (ETFs, mutual funds), 5) Invest regularly (dollar-cost averaging), 6) Learn about different asset classes, 7) Monitor and rebalance your portfolio annually.",
+    "source": "Common QA"
+  },
+  {
+    "query_id": 5,
+    "query": "What is a mortgage and how does it work?",
+    "response": "What is a mortgage and how does it work?",
+    "source": "Generated"
+  },
+  {
+    "query_id": 6,
+    "query": "What are the benefits of opening a savings account?",
+    "response": "What are the benefits of opening a savings account?",
+    "source": "Generated"
+  },
+  {
+    "query_id": 7,
+    "query": "How do I transfer money internationally?",
+    "response": "How do I transfer money internationally?",
+    "source": "Generated"
+  },
+  {
+    "query_id": 8,
+    "query": "What is cryptocurrency and should I invest in it?",
+    "response": "What is cryptocurrency and should I invest in it?",
+    "source": "Generated"
+  },
+  {
+    "query_id": 9,
+    "query": "How can I improve my credit score?",
+    "response": "How can I improve my credit score?",
+    "source": "Generated"
+  },
+  {
+    "query_id": 10,
+    "query": "What is a demat account?",
+    "response": "What is a demat account?",
+    "source": "Generated"
+  }
+]

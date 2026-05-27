@@ -1,0 +1,8 @@
+{
+  "model_name": "gpt2",
+  "tokenizer_name": "gpt2",
+  "device": "cpu",
+  "model_type": "GPT-2 (Causal Language Model)",
+  "use_case": "Finance & Banking Q&A",
+  "max_length": 512
+}
